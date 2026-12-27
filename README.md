@@ -4,7 +4,7 @@ A space 4X game with Aurora-style depth: detailed colonies, industry, research, 
 
 ## Status
 
-The interface is a SvelteKit app built from the approved mockup. The game starts on present-day Earth, the only site, and its economy runs real materials, recipes and buildings from `src/lib/game/data/` on the game clock towards the first milestone. What is not built yet is mock, and the game build does not show it: the six map site scenes, the Ground forces, Commanders, Intelligence, Galaxy and Ship classes screens and the colony surface scene live in the gallery build (see _Game and gallery_).
+The interface is a SvelteKit app built from the approved mockup. The game starts on present-day Earth, the only site, and its economy runs real materials, recipes and buildings from `src/lib/game/data/` on the game clock towards the first milestone. What is not built yet is mock, and the game build does not show it: the map site scenes, the colony surface scene and every screen marked `mock: true` in `src/lib/screens/list.ts` live in the gallery build (see _Game and gallery_).
 
 `mockup/` is the approved interface as a static page with no build step. It stays as the reference the app is checked against. `mockup/scenes/` is the approved map scale and ship art reference: real distances, smooth zoom, top-down generated ships and the site scenes; serve `mockup/` and open `scenes/`.
 
